@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timmons Plumbing Co. | Austin's Most Trusted Plumbing Service</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1E3A8A; /* Deep blue for trust */
+            --secondary: #0D9488; /* Teal for modern touch */
+            --accent: #F97316; /* Vibrant orange for CTAs */
+            --light: #F8FAFC;
+            --dark: #0F172A;
+            --gray: #64748B;
+            --gold: #FBBF24;
+            --shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.7;
+            color: var(--dark);
+            background-color: #fff;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Poppins', sans-serif;
+            font-weight: 700;
+            line-height: 1.3;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1320px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding {
+            padding: 100px 0;
+        }
+
+        /* Header */
+        .main-header {
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            z-index: 1000;
+            backdrop-filter: blur(10px);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 0;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 28px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .logo-icon:after {
+            content: '';
+            position: absolute;
+            width: 30px;
+            height: 30px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            bottom: -15px;
+            right: -15px;
+        }
+
+        .logo-text h1 {
+            font-size: 24px;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+
+        .logo-text .tagline {
+            font-size: 13px;
+            color: var(--secondary);
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .nav-menu {
+            display: flex;
+            gap: 40px;
+        }
+
+        .nav-link {
+            color: var(--dark);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            position: relative;
+            padding: 5px 0;
+            transition: var(--transition);
+        }
+
+        .nav-link:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 3px;
+            background-color: var(--accent);
+            transition: var(--transition);
+        }
+
+        .nav-link:hover {
+            color: var(--primary);
+        }
+
+        .nav-link:hover:after {
+            width: 100%;
+        }
+
+        .header-cta {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .cta-button {
+            background: linear-gradient(135deg, var(--accent), #FB923C);
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: 0 5px 15px rgba(249, 115, 22, 0.3);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(249, 115, 22, 0.4);
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(rgba(30, 58, 138, 0.9), rgba(13, 148, 136, 0.9)), url('https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            padding: 180px 0 120px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background-color: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 10px 25px;
+            border-radius: 50px;
+            margin-bottom: 30px;
+            font-weight: 600;
+            letter-spacing: 1px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .hero-badge i {
+            color: var(--gold);
+        }
+
+        .hero-title {
+            font-size: 52px;
+            margin-bottom: 25px;
+            line-height: 1.2;
+        }
+
+        .hero-subtitle {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.95;
+            max-width: 700px;
+        }
+
+        .hero-highlight {
+            background-color: rgba(255, 255, 255, 0.1);
+            border-left: 4px solid var(--accent);
+            padding: 25px;
+            border-radius: 0 10px 10px 0;
+            margin-bottom: 40px;
+            backdrop-filter: blur(5px);
+        }
+
+        .hero-highlight p {
+            font-style: italic;
+            font-size: 18px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .stat-icon {
+            width: 50px;
+            height: 50px;
+            background-color: rgba(255, 255, 255, 0.2);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+        }
+
+        .stat-text .number {
+            font-size: 32px;
+            font-weight: 800;
+            display: block;
+            line-height: 1;
+        }
+
+        .stat-text .label {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.9;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .secondary-button {
+            background-color: transparent;
+            color: white;
+            border: 2px solid white;
+            padding: 14px 28px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 16px;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .secondary-button:hover {
+            background-color: white;
+            color: var(--primary);
+            transform: translateY(-3px);
+        }
+
+        /* Water Flow Animation */
+        .water-flow {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100px;
+            background: linear-gradient(transparent, rgba(255, 255, 255, 0.1));
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .water-flow:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            animation: flow 3s linear infinite;
+        }
+
+        @keyframes flow {
+            0% { left: -100%; }
+            100% { left: 100%; }
+        }
+
+        /* Services Section */
+        .services-section {
+            background-color: var(--light);
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .section-subtitle {
+            color: var(--secondary);
+            font-weight: 600;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 15px;
+        }
+
+        .section-title {
+            font-size: 42px;
+            color: var(--dark);
+            position: relative;
+            display: inline-block;
+            padding-bottom: 20px;
+        }
+
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background-color: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            position: relative;
+            height: 100%;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+        }
+
+        .service-card.highlight {
+            border: 2px solid var(--secondary);
+        }
+
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 32px;
+            margin: 30px auto 25px;
+            transition: var(--transition);
+        }
+
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+
+        .service-content {
+            padding: 0 30px 40px;
+            text-align: center;
+        }
+
+        .service-title {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        .service-description {
+            color: var(--gray);
+            margin-bottom: 25px;
+        }
+
+        .service-link {
+            color: var(--secondary);
+            font-weight: 600;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: var(--transition);
+        }
+
+        .service-link:hover {
+            color: var(--primary);
+            gap: 12px;
+        }
+
+        /* Reviews Section */
+        .reviews-section {
+            background-color: white;
+            position: relative;
+        }
+
+        .reviews-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 50px;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+
+        .rating-badge {
+            background: linear-gradient(135deg, var(--gold), #F59E0B);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 10px;
+            text-align: center;
+            min-width: 200px;
+        }
+
+        .rating-badge .rating-number {
+            font-size: 48px;
+            font-weight: 800;
+            display: block;
+            line-height: 1;
+        }
+
+        .rating-badge .rating-label {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+            gap: 30px;
+        }
+
+        .review-card {
+            background-color: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: var(--shadow);
+            position: relative;
+            border: 1px solid #E2E8F0;
+            transition: var(--transition);
+        }
+
+        .review-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .reviewer-avatar {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 700;
+            font-size: 20px;
+        }
+
+        .reviewer-details h4 {
+            font-size: 16px;
+            margin-bottom: 5px;
+        }
+
+        .reviewer-details p {
+            color: var(--gray);
+            font-size: 14px;
+        }
+
+        .review-rating {
+            color: var(--gold);
+            font-size: 18px;
+        }
+
+        .review-content {
+            font-size: 16px;
+            color: var(--dark);
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .review-date {
+            color: var(--gray);
+            font-size: 14px;
+            font-style: italic;
+        }
+
+        /* Owner Spotlight */
+        .owner-section {
+            background: linear-gradient(135deg, var(--dark) 0%, #1E293B 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .owner-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .owner-content h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .owner-content p {
+            font-size: 17px;
+            opacity: 0.9;
+            margin-bottom: 25px;
+        }
+
+        .owner-qualities {
+            margin-top: 30px;
+        }
+
+        .quality-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .quality-icon {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent);
+            font-size: 18px;
+        }
+
+        .owner-image {
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            position: relative;
+        }
+
+        .owner-image:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, var(--primary), transparent);
+            opacity: 0.3;
+            z-index: 1;
+        }
+
+        .owner-image img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Guarantee Section */
+        .guarantee-section {
+            background-color: var(--light);
+            position: relative;
+        }
+
+        .guarantee-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+        }
+
+        .guarantee-card {
+            text-align: center;
+            padding: 40px 30px;
+            border-radius: 15px;
+            background-color: white;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+        }
+
+        .guarantee-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .guarantee-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 32px;
+            margin: 0 auto 25px;
+        }
+
+        .guarantee-title {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+
+        /* Contact Section */
+        .contact-section {
+            background: linear-gradient(135deg, var(--primary) 0%, #1E40AF 100%);
+            color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            align-items: center;
+        }
+
+        .contact-info h2 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: white;
+        }
+
+        .contact-info p {
+            font-size: 18px;
+            opacity: 0.9;
+            margin-bottom: 40px;
+        }
+
+        .contact-details {
+            margin-top: 40px;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            color: white;
+        }
+
+        .contact-text h4 {
+            font-size: 18px;
+            margin-bottom: 5px;
+        }
+
+        .contact-form-container {
+            background-color: white;
+            border-radius: 15px;
+            padding: 50px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+        }
+
+        .form-title {
+            color: var(--dark);
+            font-size: 28px;
+            margin-bottom: 30px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 15px 20px;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: var(--transition);
+            font-family: 'Inter', sans-serif;
+        }
+
+        .form-control:focus {
+            outline: none;
+            border-color: var(--secondary);
+            box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.2);
+        }
+
+        /* Footer */
+        .main-footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 80px 0 30px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .footer-logo .logo-icon {
+            transform: rotate(0);
+            margin-bottom: 20px;
+        }
+
+        .footer-about p {
+            opacity: 0.8;
+            margin-bottom: 25px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .social-link:hover {
+            background-color: var(--secondary);
+            transform: translateY(-3px);
+        }
+
+        .footer-title {
+            font-size: 18px;
+            margin-bottom: 25px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .footer-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 3px;
+            background-color: var(--secondary);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-links a:hover {
+            color: white;
+            padding-left: 5px;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 14px;
+        }
+
+        /* Floating Badge */
+        .floating-badge {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: linear-gradient(135deg, var(--accent), #FB923C);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(249, 115, 22, 0.3);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+        }
+
+        .floating-badge:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(249, 115, 22, 0.4);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 992px) {
+            .hero-title {
+                font-size: 42px;
+            }
+            
+            .contact-container, .owner-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .nav-menu {
+                display: none;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 32px;
+            }
+            
+            .section-title {
+                font-size: 32px;
+            }
+            
+            .services-grid, .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .hero-stats {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .hero-buttons {
+                flex-direction: column;
+                align-items: stretch;
+            }
+            
+            .cta-button, .secondary-button {
+                width: 100%;
+                text-align: center;
+                justify-content: center;
+            }
+            
+            .floating-badge {
+                bottom: 20px;
+                right: 20px;
+                left: 20px;
+                justify-content: center;
+            }
+        }
+
+        /* Animation for cards */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .animate-fadeInUp {
+            animation: fadeInUp 0.6s ease forwards;
+        }
+
+        /* Water Drip Animation */
+        .water-drip {
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            z-index: 1;
+            animation: drip 8s infinite linear;
+        }
+
+        @keyframes drip {
+            0% {
+                top: -20px;
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                top: 100%;
+                opacity: 0;
+            }
+        }
+
+        /* Review Badge */
+        .review-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: rgba(251, 191, 36, 0.1);
+            color: var(--gold);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-user-tie"></i>
+                </div>
+                <div class="logo-text">
+                    <h1>Timmons Plumbing Co.</h1>
+                    <p class="tagline">Residential & Commercial Plumbing</p>
+                </div>
+            </a>
+            
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#owner" class="nav-link">Meet Jeremy</a>
+                <a href="#guarantee" class="nav-link">Our Promise</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="header-cta">
+                <a href="#contact" class="cta-button">
+                    <i class="fas fa-phone-alt"></i> Schedule Service
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="hero-content animate-fadeInUp">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span>5.0 Rating • 52 Google Reviews</span>
+                </div>
+                <h1 class="hero-title">Austin's Most Trusted Plumbing Service</h1>
+                <p class="hero-subtitle">With exceptional reviews and a personal touch, Timmons Plumbing Co. delivers professional plumbing solutions for both residential and commercial clients across Austin.</p>
+                
+                <div class="hero-highlight">
+                    <p>"Jeremy is the only plumber we'll use from now-on. He was excellent with communication, did exactly what he said, his prices were the best I've seen in Austin, and the work was done fast, well, and no mess left behind." - Sasha German</p>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <div class="stat-text">
+                            <span class="number">5.0</span>
+                            <span class="label">Google Rating</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-text">
+                            <span class="number">52+</span>
+                            <span class="label">5-Star Reviews</span>
+                        </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <div class="stat-text">
+                            <span class="number">4.9</span>
+                            <span class="label">HomeAdvisor</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-buttons">
+                    <a href="#contact" class="cta-button">
+                        <i class="fas fa-phone-alt"></i> Get Your Free Quote
+                    </a>
+                    <a href="#reviews" class="secondary-button">
+                        <i class="fas fa-comments"></i> Read Our Reviews
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="water-flow"></div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section section-padding" id="services">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Our Services</p>
+                <h2 class="section-title">Professional Plumbing Solutions</h2>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card highlight animate-fadeInUp">
+                    <div class="service-icon">
+                        <i class="fas fa-thermometer-half"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Water Heater Services</h3>
+                        <p class="service-description">Professional installation, repair, and replacement of tank and tankless water heaters with extended warranty options.</p>
+                        <a href="#contact" class="service-link">Get Quote <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="service-card animate-fadeInUp" style="animation-delay: 0.1s;">
+                    <div class="service-icon">
+                        <i class="fas fa-toilet"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Toilet Installation & Repair</h3>
+                        <p class="service-description">Expert toilet installation, repair, and replacement services with impeccable workmanship and no mess left behind.</p>
+                        <a href="#contact" class="service-link">Schedule Service <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="service-card animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="service-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Plumbing Repairs</h3>
+                        <p class="service-description">Fast, efficient repairs for leaks, low water pressure, frozen pipes, and all other plumbing issues.</p>
+                        <a href="#contact" class="service-link">Repair Request <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="service-card animate-fadeInUp" style="animation-delay: 0.3s;">
+                    <div class="service-icon">
+                        <i class="fas fa-shower"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Shower & Faucet Repair</h3>
+                        <p class="service-description">Professional repair and replacement of shower cartridges, faucets, and all bathroom fixtures.</p>
+                        <a href="#contact" class="service-link">Fix My Fixture <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="service-card animate-fadeInUp" style="animation-delay: 0.4s;">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Residential Plumbing</h3>
+                        <p class="service-description">Complete plumbing services for Austin homes, from emergency repairs to full bathroom remodels.</p>
+                        <a href="#contact" class="service-link">Home Services <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <div class="service-card animate-fadeInUp" style="animation-delay: 0.5s;">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <div class="service-content">
+                        <h3 class="service-title">Commercial Plumbing</h3>
+                        <p class="service-description">Reliable plumbing solutions for businesses, property managers, and commercial properties throughout Austin.</p>
+                        <a href="#contact" class="service-link">Business Solutions <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section section-padding" id="reviews">
+        <div class="container">
+            <div class="reviews-header">
+                <div>
+                    <p class="section-subtitle">Testimonials</p>
+                    <h2 class="section-title">What Our Clients Say</h2>
+                </div>
+                <div class="rating-badge">
+                    <span class="rating-number">5.0</span>
+                    <span class="rating-label">Google Rating</span>
+                </div>
+            </div>
+            
+            <div class="reviews-grid">
+                <div class="review-card animate-fadeInUp">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">SG</div>
+                            <div class="reviewer-details">
+                                <h4>Sasha German</h4>
+                                <p>Local Guide • 122 Reviews</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-content">"Jeremy is the only plumber we'll use from now-on. He was excellent with communication, did exactly what he said, his prices were the best I've seen in Austin, and the work was done fast, well, and no mess left behind. I would highly recommend him!"</p>
+                    <p class="review-date">2 months ago</p>
+                </div>
+                
+                <div class="review-card animate-fadeInUp" style="animation-delay: 0.1s;">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">JM</div>
+                            <div class="reviewer-details">
+                                <h4>Joseph Maldonado</h4>
+                                <p>Local Guide • 19 Reviews</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-content">"Jeremy was exceptional. He was on time, extremely courteous, as efficient a craftsman as I have ever witnessed. His work was impeccable, spot on, done professionally and he left NOT a trace that he was even here other than the wonderful new toilets he installed."</p>
+                    <p class="review-date">6 months ago</p>
+                </div>
+                
+                <div class="review-card animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">RF</div>
+                            <div class="reviewer-details">
+                                <h4>Rachael Frasier</h4>
+                                <p>9 Reviews</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-content">"I've hired Jeremy twice now and I cannot recommend him enough! He is punctual and professional, has fair prices, and does a great job at any plumbing issue I've had, from a leaky toilet to water heater replacement and everything in between."</p>
+                    <p class="review-date">7 months ago</p>
+                </div>
+                
+                <div class="review-card animate-fadeInUp" style="animation-delay: 0.3s;">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">SC</div>
+                            <div class="reviewer-details">
+                                <h4>Stephen Chambers</h4>
+                                <p>Local Guide • 13 Reviews</p>
+                            </div>
+                        </div>
+                        <div class="review-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="review-content">"Talk about the best plumbing experience! Jeremy Timmons is super nice, clean, well groomed, response quickly, and does excellent work at great prices. We had our kitchen completely remodeled and he was out to install all the new plumbing at the right time in the process."</p>
+                    <p class="review-date">4 years ago</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Owner Spotlight -->
+    <section class="owner-section section-padding" id="owner">
+        <div class="container">
+            <div class="owner-container">
+                <div class="owner-content">
+                    <p class="section-subtitle" style="color: var(--accent);">Meet Your Plumber</p>
+                    <h2>Jeremy Timmons - Your Trusted Plumbing Expert</h2>
+                    <p>With years of experience and a commitment to excellence, Jeremy personally oversees every job to ensure the highest quality workmanship and customer satisfaction.</p>
+                    
+                    <div class="owner-qualities">
+                        <div class="quality-item">
+                            <div class="quality-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div>
+                                <h4>Punctual & Reliable</h4>
+                                <p>Consistently arrives on time or early for appointments</p>
+                            </div>
+                        </div>
+                        
+                        <div class="quality-item">
+                            <div class="quality-icon">
+                                <i class="fas fa-comments"></i>
+                            </div>
+                            <div>
+                                <h4>Excellent Communication</h4>
+                                <p>Clear communication throughout the entire process</p>
+                            </div>
+                        </div>
+                        
+                        <div class="quality-item">
+                            <div class="quality-icon">
+                                <i class="fas fa-dollar-sign"></i>
+                            </div>
+                            <div>
+                                <h4>Fair & Transparent Pricing</h4>
+                                <p>Best prices in Austin with no hidden fees</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-buttons" style="margin-top: 30px;">
+                        <a href="#contact" class="cta-button">
+                            <i class="fas fa-phone-alt"></i> Work With Jeremy
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="owner-image">
+                    <!-- Water drip animations -->
+                    <div class="water-drip" style="left: 10%; animation-delay: 0s;"></div>
+                    <div class="water-drip" style="left: 30%; animation-delay: 1s;"></div>
+                    <div class="water-drip" style="left: 50%; animation-delay: 2s;"></div>
+                    <div class="water-drip" style="left: 70%; animation-delay: 3s;"></div>
+                    <div class="water-drip" style="left: 90%; animation-delay: 4s;"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Guarantee Section -->
+    <section class="guarantee-section section-padding" id="guarantee">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-subtitle">Our Promise</p>
+                <h2 class="section-title">The Timmons Plumbing Guarantee</h2>
+            </div>
+            
+            <div class="guarantee-container">
+                <div class="guarantee-card animate-fadeInUp">
+                    <div class="guarantee-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="guarantee-title">Quality Workmanship</h3>
+                    <p>Every job is completed to the highest standards with attention to detail and professional craftsmanship.</p>
+                </div>
+                
+                <div class="guarantee-card animate-fadeInUp" style="animation-delay: 0.1s;">
+                    <div class="guarantee-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 class="guarantee-title">Honest Service</h3>
+                    <p>We provide honest assessments and only recommend necessary repairs with transparent pricing.</p>
+                </div>
+                
+                <div class="guarantee-card animate-fadeInUp" style="animation-delay: 0.2s;">
+                    <div class="guarantee-icon">
+                        <i class="fas fa-broom"></i>
+                    </div>
+                    <h3 class="guarantee-title">Clean & Tidy</h3>
+                    <p>We leave your property cleaner than we found it, with no mess left behind after completing our work.</p>
+                </div>
+                
+                <div class="guarantee-card animate-fadeInUp" style="animation-delay: 0.3s;">
+                    <div class="guarantee-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="guarantee-title">On-Time Service</h3>
+                    <p>We respect your time and arrive promptly for scheduled appointments, often arriving early.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding" id="contact">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h2>Ready for Professional Plumbing Service?</h2>
+                    <p>Contact us today for a free quote or to schedule service. Jeremy personally responds to all inquiries to ensure you get the best possible service.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Call or Text</h4>
+                                <p>Fast response for quotes and emergency service</p>
+                                <a href="#contact-form" class="cta-button" style="margin-top: 10px; display: inline-block;">
+                                    <i class="fas fa-phone-alt"></i> Contact Now
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Business Hours</h4>
+                                <p>Monday - Friday: 8:00 AM - 4:00 PM</p>
+                                <p>Emergency Services Available</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Service Areas</h4>
+                                <p>Serving Austin and surrounding areas</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="hero-buttons" style="margin-top: 40px;">
+                        <a href="#contact-form" class="cta-button">
+                            <i class="fas fa-phone-alt"></i> Get Free Quote
+                        </a>
+                        <a href="https://wa.me/15127871002" class="secondary-button" target="_blank">
+                            <i class="fab fa-whatsapp"></i> WhatsApp Message
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <h3 class="form-title">Request Service</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Your Phone Number" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email" class="form-label">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="Your Email Address">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="service" class="form-label">Service Needed</label>
+                            <select id="service" class="form-control">
+                                <option value="">Select Service</option>
+                                <option value="water-heater">Water Heater Service</option>
+                                <option value="toilet">Toilet Installation/Repair</option>
+                                <option value="repairs">Plumbing Repairs</option>
+                                <option value="shower">Shower/Faucet Repair</option>
+                                <option value="residential">Residential Plumbing</option>
+                                <option value="commercial">Commercial Plumbing</option>
+                                <option value="emergency">Emergency Service</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="form-label">Message</label>
+                            <textarea id="message" class="form-control" placeholder="Describe your plumbing issue..." rows="4"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="cta-button" style="width: 100%; padding: 18px;">
+                            <i class="fas fa-paper-plane"></i> Send Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <div class="logo-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                    </div>
+                    <p>Timmons Plumbing Co. delivers exceptional plumbing services with a personal touch. With a 5.0 Google rating and countless satisfied customers, we're Austin's most trusted plumbing service.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-google"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-yelp"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-services">
+                    <h4 class="footer-title">Our Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-check"></i> Water Heater Services</a></li>
+                        <li><a href="#"><i class="fas fa-check"></i> Toilet Installation</a></li>
+                        <li><a href="#"><i class="fas fa-check"></i> Plumbing Repairs</a></li>
+                        <li><a href="#"><i class="fas fa-check"></i> Shower & Faucet Repair</a></li>
+                        <li><a href="#"><i class="fas fa-check"></i> Residential & Commercial</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4 class="footer-title">Contact Info</h4>
+                    <ul class="footer-links">
+                        <li><a href="#contact"><i class="fas fa-phone-alt"></i> Schedule Service</a></li>
+                        <li><a href="mailto:jeremy@timmonsplumbing.com"><i class="fas fa-envelope"></i> jeremy@timmonsplumbing.com</a></li>
+                        <li><a href="#"><i class="fas fa-clock"></i> Mon-Fri: 8AM-4PM</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Serving Austin, TX</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Timmons Plumbing Co. All rights reserved. | Residential & Commercial Plumbing Service</p>
+                <p style="margin-top: 10px;">5.0 Google Rating • 52+ 5-Star Reviews • 4.9 HomeAdvisor Rating</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Badge -->
+    <a href="#contact" class="floating-badge">
+        <i class="fas fa-star"></i>
+        <span>5.0 Rating • 52+ Reviews</span>
+    </a>
+
+    <script>
+        // Form Submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            
+            // Show success message
+            alert(`Thank you ${name}! Your service request for ${service} has been received. Jeremy will contact you at ${phone} within 30 minutes.`);
+            
+            // Reset form
+            document.getElementById('contactForm').reset();
+            
+            // Scroll to top
+            window.scrollTo({top: 0, behavior: 'smooth'});
+        });
+        
+        // Call Now buttons functionality
+        document.querySelectorAll('.cta-button[href="#contact"]').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                // Show call confirmation
+                const confirmCall = confirm("Click OK to contact Timmons Plumbing Co. for professional service.");
+                if (confirmCall) {
+                    // In a real implementation, this would trigger a phone call
+                    // For demo purposes, we'll just show a message
+                    alert("Connecting you with Timmons Plumbing Co...");
+                }
+            });
+        });
+        
+        // Animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+        
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate-fadeInUp');
+                }
+            });
+        }, observerOptions);
+        
+        // Observe all elements with the animation class
+        document.querySelectorAll('.animate-fadeInUp').forEach(el => {
+            observer.observe(el);
+        });
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Create water drips in owner section
+        function createWaterDrips() {
+            const ownerImage = document.querySelector('.owner-image');
+            if (ownerImage) {
+                for (let i = 0; i < 15; i++) {
+                    const drip = document.createElement('div');
+                    drip.classList.add('water-drip');
+                    
+                    const left = Math.random() * 100;
+                    const delay = Math.random() * 10;
+                    const duration = Math.random() * 5 + 5;
+                    
+                    drip.style.left = `${left}%`;
+                    drip.style.animationDelay = `${delay}s`;
+                    drip.style.animationDuration = `${duration}s`;
+                    
+                    ownerImage.appendChild(drip);
+                }
+            }
+        }
+        
+        // Call function to create water drips
+        createWaterDrips();
+        
+        // Add floating water drops in hero section
+        function createHeroWaterDrops() {
+            const heroSection = document.querySelector('.hero-section');
+            for (let i = 0; i < 10; i++) {
+                const drop = document.createElement('div');
+                drop.classList.add('water-drip');
+                
+                const left = Math.random() * 100;
+                const delay = Math.random() * 10;
+                const duration = Math.random() * 5 + 5;
+                
+                drop.style.left = `${left}%`;
+                drop.style.animationDelay = `${delay}s`;
+                drop.style.animationDuration = `${duration}s`;
+                
+                heroSection.appendChild(drop);
+            }
+        }
+        
+        // Call function to create hero water drops
+        createHeroWaterDrops();
+    </script>
+</body>
+</html>
